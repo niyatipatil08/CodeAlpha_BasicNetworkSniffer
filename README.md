@@ -112,11 +112,12 @@ no
 
 ### Sample Packet Analysis
 
-![Sample Packet Analysis](./screenshots/01_Sample_Packet_Analysis.png)
+![Sample Packet Analysis](./01_Sample_Packet_Analysis.png)
 
 ### Live Packet Capture
 
-![Live Packet Capture](./screenshots/02_Live_Packet_Capture.png)
+![Live Packet Capture](./02_Live_Packet_Capture.png)
+
 ## Learning Outcomes
 
 Through this project, I gained practical knowledge of:
